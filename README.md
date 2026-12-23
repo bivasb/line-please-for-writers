@@ -1,4 +1,8 @@
-# Line Please for Writers · Policy Pages
+# Line Please for Writers — Policy Pages
+
+**Public policy documents for Line Please for Writers; application source is not included.**
+
+For users looking for policy information.
 
 The public privacy-policy and terms pages for **Line Please for Writers**. This repository holds the policy website, not the application source.
 
@@ -26,3 +30,7 @@ These HTML files can use GitHub Pages or another static host. Review their wordi
 ## License
 
 Original code is provided under the [MIT license](LICENSE). Third-party components and media retain their own licenses and rights.
+
+---
+
+[More engineering projects](https://github.com/bivasb)
