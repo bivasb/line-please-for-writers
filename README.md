@@ -4,7 +4,7 @@
 
 For users looking for policy information.
 
-The public privacy-policy and terms pages for **Line Please for Writers**. This repository holds the policy website, not the application source.
+Find the application's public policies in two directly accessible HTML pages. This repository holds the policy website, not the application source. No application installation or build is required.
 
 ## 🧭 Pages
 
